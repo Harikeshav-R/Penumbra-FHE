@@ -910,7 +910,10 @@ calibration row showing how Penumbra's TFHE compares with Concrete-ML on the sam
 ### Tasks
 
 - [X] **Freeze** the library commit used for the runs and record its hash. Any later library
-      change means rerunning this phase. (Frozen at `3833c9436f872642f3e0407a8ae4dc5c0f473023`.)
+      change means rerunning this phase. (Frozen at `3833c9436f872642f3e0407a8ae4dc5c0f473023`.
+      Note for Phase 17: the measured executable and fixtures remain frozen at this commit; subsequent
+      benchmark harness refactors on `main` are excluded from the measured artifact, while committed
+      results are read from revision `dffc541071f3b36be91daee7b6f1733f2463cd95`.)
 - [X] **Run the full protocol** on the pinned M3 Pro, `--release`, machine otherwise idle,
       pinned thread count, both backends, all committed models:
       - Criterion latency;
@@ -984,9 +987,11 @@ Phase 16 results. Written in a **separate repository** (`docs/PAPER.md` D20).
 
 ### Tasks
 
-- [ ] Create the paper repository with the ACM `sigconf` template. Target WAHC-style limits:
-      12 pages including references (confirm against the WAHC 2027 CFP when published).
-- [ ] **Can start now (alongside Phase 14):**
+- [X] Create the paper repository with the ACM `sigconf` template. Target WAHC-style limits:
+      12 pages including references (provisional against the WAHC 2027 CFP). (Completed in
+      `Penumbra-FHE-Paper` on branch `docs/paper-writing`; vendored unmodified `acmart.cls` and
+      `ACM-Reference-Format.bst`; generated PDF is 11 pages.)
+- [X] **Can start now (alongside Phase 14):**
       - **Introduction:** motivation; the controlled-comparison contribution; the
         positioning statement (`docs/PAPER.md` §3).
       - **Background, written for non-FHE ML readers:**
@@ -1002,7 +1007,7 @@ Phase 16 results. Written in a **separate repository** (`docs/PAPER.md` D20).
       - **Related work:** HE-MAN, Viand et al. SoK, HEIR, PEGASUS, CHIMERA, LOHEN, TT-TFHE,
         Concrete-ML (Chillotti et al.), EVA, LoLa, CryptoNets. Pull citations from
         `docs/PAPER.md` §3 and verify each against the primary source.
-- [ ] **After Phase 16:**
+- [X] **After Phase 16:**
       - **Results:**
         - latency with CIs;
         - peak memory;
@@ -1019,16 +1024,20 @@ Phase 16 results. Written in a **separate repository** (`docs/PAPER.md` D20).
         - what batching would change (described, not claimed).
       - **Threats to validity and limitations:** carry forward `docs/COMPARISON.md`'s list,
         updated.
-- [ ] Generate every figure and table with a script from the Phase 16 results JSON. No
-      hand-typed numbers.
-- [ ] Apply the claim-wording rules (`docs/PAPER.md` §5) in a dedicated pass.
-- [ ] No AI/agent authorship attribution anywhere (`AGENTS.md` §8).
+- [X] Generate every figure and table with a script from the Phase 16 results JSON. No
+      hand-typed numbers. (Implemented in `Penumbra-FHE-Paper/scripts/generate_paper.py`; generates
+      `values.tex`, `data-index.json`, 8 tables, and 3 TikZ/PGFPlots figures from locked Git blobs.)
+- [X] Apply the claim-wording rules (`docs/PAPER.md` §5) in a dedicated pass. (Audited and recorded
+      in `Penumbra-FHE-Paper/evidence/phase17-self-check.md`.)
+- [X] No AI/agent authorship attribution anywhere (`AGENTS.md` §8). (Verified: anonymous ACM sigconf
+      template; no agent signatures, headers, or attribution.)
 
 ### Exit Criteria
 
-- A complete draft within the page limit; every number generated from committed results.
-- A self-check against `docs/PAPER.md` §5 is done and recorded in the paper repo.
-
+- [X] A complete draft within the page limit; every number generated from committed results. (11 pages,
+      `target/pdf/main.pdf`; verified via `scripts.check_paper`.)
+- [X] A self-check against `docs/PAPER.md` §5 is done and recorded in the paper repo. (Recorded in
+      `Penumbra-FHE-Paper/evidence/phase17-self-check.md`.)
 ### Pitfalls
 
 - **Letting results reshape the method.** The method section is written before the final

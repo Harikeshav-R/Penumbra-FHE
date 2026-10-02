@@ -303,9 +303,12 @@ Each entry: the decision, then why. Rejected alternatives are listed where they 
   The paper repo carries one script that rebuilds every table and figure from this repo's
   `docs/results/*.json`. State the toolchain exactly: nightly rustc, `poulpy-ckks 0.8.3`,
   `tfhe 1.8.1`.
-- **D20: Repository split.** Paper source (LaTeX, ACM sigconf template, figures, the Concrete-ML
-  calibration script) lives in a **separate repo**. Library changes follow the normal rules on
-  feature branches: golden test, fmt/clippy, ruff/black, Conventional Commits.
+- **D20: Repository split & Phase 17 artifact provenance.** Paper source (LaTeX, ACM sigconf template,
+  figures, the Concrete-ML calibration script) lives in a **separate repo**. The paper's measured
+  executable and fixtures remain frozen at commit `3833c9436f872642f3e0407a8ae4dc5c0f473023` exclusively;
+  committed benchmark results are read from evidence-bearing revision `dffc541071f3b36be91daee7b6f1733f2463cd95`.
+  Later harness refactors on `main` are outside the measured artifact. Library changes follow the normal
+  rules on feature branches: golden test, fmt/clippy, ruff/black, Conventional Commits.
 - **D21: Timeline.** The phases run in order (ROADMAP 13 → 19). The exception: **the setup and
   related-work sections are written in parallel with Phases 14–16**, because they depend on no
   result. The results and discussion sections wait for Phase 16, so the numbers cannot reshape

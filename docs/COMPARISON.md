@@ -110,20 +110,20 @@ Stated in advance, and to be restated alongside any published result.
 
 | Model | TFHE Latency (median [95% CI]) | CKKS Latency (median [95% CI]) | Ratio (TFHE / CKKS) | TFHE Server RSS | CKKS Server RSS | Memory Ratio (CKKS / TFHE) |
 |---|---|---|---:|---:|---:|---:|
-| `phase2_logreg` | 0.3258 s [0.3245 s .. 0.3269 s] | 0.3404 s [0.3400 s .. 0.3416 s] | **0.96x (TFHE faster)** | 276.44 MB | 5146.77 MB | 18.6x |
-| `phase4_cnn` | 15.6253 s [15.4665 s .. 15.9245 s] | 0.4932 s [0.4891 s .. 0.5013 s] | 31.68x | 291.88 MB | 5247.70 MB | 18.0x |
-| `phase5_digits` | 75.3691 s [75.0327 s .. 75.6319 s] | 1.0833 s [1.0695 s .. 1.0974 s] | 69.57x | 329.73 MB | 4454.91 MB | 13.5x |
-| `phase5_qat` | 68.5777 s [68.4621 s .. 68.7342 s] | 0.9794 s [0.9650 s .. 0.9886 s] | 70.02x | 325.16 MB | 3942.00 MB | 12.1x |
-| `phase6_onnx` | 75.6790 s [75.2890 s .. 75.9957 s] | 1.0824 s [1.0770 s .. 1.0936 s] | 69.92x | 324.55 MB | 4873.66 MB | 15.0x |
-| `phase6_sklearn` | 12.1230 s [11.9946 s .. 12.2211 s] | 0.3787 s [0.3773 s .. 0.3829 s] | 32.01x | 351.36 MB | 4326.44 MB | 12.3x |
-| `phase7_faces` | 123.0731 s [122.9415 s .. 123.2908 s] | 2.0114 s [2.0031 s .. 2.0212 s] | 61.19x | 497.81 MB | 4119.27 MB | 8.3x |
-| `phase8_trees` | 4.6731 s [4.6128 s .. 4.7388 s] | *Unsupported (depth budget exceeded)* | — | 274.58 MB | — | — |
-| `phase8_branch` | 35.3862 s [35.1211 s .. 35.8782 s] | 0.7333 s [0.7312 s .. 0.7371 s] | 48.26x | 365.11 MB | 4244.89 MB | 11.6x |
-| `phase8_bn_cnn` | 88.0627 s [87.8985 s .. 88.2597 s] | 1.0035 s [0.9982 s .. 1.0121 s] | 87.76x | 318.38 MB | 4054.78 MB | 12.7x |
-| `phase8_gap_cnn` | 162.9067 s [162.3718 s .. 163.0674 s] | 1.7180 s [1.7022 s .. 1.7298 s] | 94.82x | 330.22 MB | 5255.83 MB | 15.9x |
-| `phase8_tanh` | 28.1181 s [27.8604 s .. 28.4598 s] | 0.6359 s [0.6313 s .. 0.6397 s] | 44.22x | 361.86 MB | 3948.52 MB | 10.9x |
-| `phase8_xgb` | 4.8506 s [4.7964 s .. 4.9365 s] | *Unsupported (depth budget exceeded)* | — | 273.73 MB | — | — |
-| `phase11_tabular_mlp` | 9.2257 s [9.1662 s .. 9.2561 s] | 0.4185 s [0.4165 s .. 0.4202 s] | 22.04x | 301.50 MB | 4400.12 MB | 14.6x |
+| `phase2_logreg` | 0.3258 s [0.3245 s .. 0.3269 s] | 0.3404 s [0.3400 s .. 0.3416 s] | **0.96x (TFHE faster)** | 276.44 MiB | 5146.77 MiB | 18.6x |
+| `phase4_cnn` | 15.6253 s [15.4665 s .. 15.9245 s] | 0.4932 s [0.4891 s .. 0.5013 s] | 31.68x | 291.88 MiB | 5247.70 MiB | 18.0x |
+| `phase5_digits` | 75.3691 s [75.0327 s .. 75.6319 s] | 1.0833 s [1.0695 s .. 1.0974 s] | 69.57x | 329.73 MiB | 4454.91 MiB | 13.5x |
+| `phase5_qat` | 68.5777 s [68.4621 s .. 68.7342 s] | 0.9794 s [0.9650 s .. 0.9886 s] | 70.02x | 325.16 MiB | 3942.00 MiB | 12.1x |
+| `phase6_onnx` | 75.6790 s [75.2890 s .. 75.9957 s] | 1.0824 s [1.0770 s .. 1.0936 s] | 69.92x | 324.55 MiB | 4873.66 MiB | 15.0x |
+| `phase6_sklearn` | 12.1230 s [11.9946 s .. 12.2211 s] | 0.3787 s [0.3773 s .. 0.3829 s] | 32.01x | 351.36 MiB | 4326.44 MiB | 12.3x |
+| `phase7_faces` | 123.0731 s [122.9415 s .. 123.2908 s] | 2.0114 s [2.0031 s .. 2.0212 s] | 61.19x | 497.81 MiB | 4119.27 MiB | 8.3x |
+| `phase8_trees` | 4.6731 s [4.6128 s .. 4.7388 s] | *Unsupported (depth budget exceeded)* | — | 274.58 MiB | — | — |
+| `phase8_branch` | 35.3862 s [35.1211 s .. 35.8782 s] | 0.7333 s [0.7312 s .. 0.7371 s] | 48.26x | 365.11 MiB | 4244.89 MiB | 11.6x |
+| `phase8_bn_cnn` | 88.0627 s [87.8985 s .. 88.2597 s] | 1.0035 s [0.9982 s .. 1.0121 s] | 87.76x | 318.38 MiB | 4054.78 MiB | 12.7x |
+| `phase8_gap_cnn` | 162.9067 s [162.3718 s .. 163.0674 s] | 1.7180 s [1.7022 s .. 1.7298 s] | 94.82x | 330.22 MiB | 5255.83 MiB | 15.9x |
+| `phase8_tanh` | 28.1181 s [27.8604 s .. 28.4598 s] | 0.6359 s [0.6313 s .. 0.6397 s] | 44.22x | 361.86 MiB | 3948.52 MiB | 10.9x |
+| `phase8_xgb` | 4.8506 s [4.7964 s .. 4.9365 s] | *Unsupported (depth budget exceeded)* | — | 273.73 MiB | — | — |
+| `phase11_tabular_mlp` | 9.2257 s [9.1662 s .. 9.2561 s] | 0.4185 s [0.4165 s .. 0.4202 s] | 22.04x | 301.50 MiB | 4400.12 MiB | 14.6x |
 
 *(Source: [`docs/results/phase16-paper-final.json`](./results/phase16-paper-final.json) @ `3833c94`.)*
 
@@ -155,15 +155,15 @@ Stated in advance, and to be restated alongside any published result.
 Key material, ciphertext dimensions, and memory footprints across the suite (source [`docs/results/phase16-paper-final.json`](./results/phase16-paper-final.json) @ `3833c94`):
 
 - **Server memory footprint (Peak RSS):**
-  - TFHE server evaluation requires **273.73 MB to 497.81 MB** of peak resident set size across all models.
-  - CKKS server evaluation requires **3,942.00 MB to 5,255.83 MB** (3.85 GiB to 5.13 GiB) of peak resident set size.
+  - TFHE server evaluation requires **273.73 MiB to 497.81 MiB** of peak resident set size across all models.
+  - CKKS server evaluation requires **3,942.00 MiB to 5,255.83 MiB** (3.85 GiB to 5.13 GiB) of peak resident set size.
   - CKKS server memory overhead is **8.3x to 18.6x higher** than TFHE.
 - **Ciphertext sizes:**
-  - TFHE encodes each integer element as a radix ciphertext (`num_blocks` shortint ciphertexts). Input ciphertexts scale linearly with input tensor length and radix blocks (from 3.30 MB on 30-feature tabular inputs to 44.22 MB on 256-element faces; `phase2_logreg` is 6.03 MB). Output ciphertexts range from 16.1 KB (scalar decision) to 1.57 MB.
-  - CKKS encodes entire tensors into single SIMD ciphertexts ($N = 16384$, $k = 360$). Every input and output ciphertext is exactly 4.75 MB regardless of tensor dimension ($\le 256$ elements).
+  - TFHE encodes each integer element as a radix ciphertext (`num_blocks` shortint ciphertexts). Input ciphertexts scale linearly with input tensor length and radix blocks (from 3.30 MiB on 30-feature tabular inputs to 44.22 MiB on 256-element faces; `phase2_logreg` is 6.03 MiB). Output ciphertexts range from 16.11 KiB (scalar decision) to 1.57 MiB.
+  - CKKS encodes entire tensors into single SIMD ciphertexts ($N = 16384$, $k = 360$). Every input and output ciphertext is exactly 4.75 MiB regardless of tensor dimension ($\le 256$ elements).
 - **Key material sizes:**
-  - TFHE client key: 23.4 KB; server key (bootstrapping and key-switching keys): 114.84 MB.
-  - CKKS client key: 128.1 KB; server key (Galois rotation keys + relinearization keys): 1,782.50 MB (1.74 GiB, a 15.5x storage overhead).
+  - TFHE client key: 750 B; server key (bootstrapping and key-switching keys): 114.84 MiB.
+  - CKKS client key: 640 B; server key (Galois rotation keys + relinearization keys): 1,782.50 MiB (1.74 GiB, a 15.5x storage overhead).
 - **Scheme cost proxies:**
   - TFHE cost is dominated by radix carry propagation and LUT lookups: total PBS ranges from 91 on `phase2_logreg` to 65,629 on `phase8_gap_cnn`. Across all models, logical lookup PBS accounts for a small fraction (0 to 256 lookups), while carry propagation accounts for 90 to 65,373 PBS (D16 breakdown).
   - CKKS cost is dominated by BSGS rotations (16 to 85 rotations per sample) and polynomial evaluation rescales (1 to 12 rescales across depth levels 1 to 5).
@@ -173,10 +173,10 @@ Key material, ciphertext dimensions, and memory footprints across the suite (sou
 The study answers the motivating questions with concrete, reproducible data on committed workloads:
 
 1. **The core questions answered:**
-   - **Shallow / linear models:** On single-layer binary logistic regression (`phase2_logreg`), **the provisional status is resolved**: under canonical Criterion evaluation, TFHE evaluates in **0.3258 s [0.3245 s .. 0.3269 s]** vs CKKS **0.3404 s [0.3400 s .. 0.3416 s]** (a **0.96x** ratio; TFHE is faster). The 95% confidence intervals do not overlap. TFHE achieves this latency advantage without polynomial approximation, without SIMD rotation overhead, and with an **18.6x lower server RAM footprint** (276.44 MB vs 5146.77 MB).
+   - **Shallow / linear models:** On single-layer binary logistic regression (`phase2_logreg`), **the provisional status is resolved**: under canonical Criterion evaluation, TFHE evaluates in **0.3258 s [0.3245 s .. 0.3269 s]** vs CKKS **0.3404 s [0.3400 s .. 0.3416 s]** (a **0.96x** ratio; TFHE is faster). The 95% confidence intervals do not overlap. TFHE achieves this latency advantage without polynomial approximation, without SIMD rotation overhead, and with an **18.6x lower server RAM footprint** (276.44 MiB vs 5146.77 MiB).
    - **Multi-layer convolutional networks:** On deep multi-layer CNNs (`phase4_cnn`, `phase5_digits`, `phase5_qat`, `phase6_onnx`, `phase7_faces`, `phase8_bn_cnn`, `phase8_gap_cnn`), CKKS under SIMD tensor packing (Option B) is **31.7x to 94.8x faster** than TFHE (evaluating in 0.49 s to 2.01 s per sample vs TFHE's 15.6 s to 162.9 s). SIMD batching within a single packed ciphertext vastly outperforms element-wise multi-block carry-propagation arithmetic.
    - **Accuracy and exactness:** TFHE guarantees bit-for-bit exact identity with the quantized integer specification across all 14 models (420/420 spot checks passed). CKKS introduces bounded approximation error (max error 0.0002 to 263.4 across models), all within declared calibration bounds. On networks with sharp step functions (`phase8_branch`), polynomial approximation error can lead to substantial label flip rates (80.28%), whereas TFHE remains 100% exact.
-   - **Server memory and deployment overhead:** CKKS pays for its latency advantage with substantial infrastructure overhead: server peak RSS is **10x to 19x higher** (4–5 GB vs ~300 MB), and evaluation keys are **15.5x larger** (1.74 GiB vs 114.84 MB).
+   - **Server memory and deployment overhead:** CKKS pays for its latency advantage with substantial infrastructure overhead: server peak RSS is **8.3x to 18.6x higher** (3.85–5.13 GiB vs 274–498 MiB), and evaluation keys are **15.5x larger** (1.74 GiB vs 114.84 MiB).
 
 2. **D17: Within-scheme implementation gain (N) vs cross-scheme gap (M):**
    In [`docs/BENCHMARKS.md` Table 4](./BENCHMARKS.md#table-4-d17-beforeafter-tfhe-analysis-within-scheme-speedup-n-vs-cross-scheme-gap-m), per-tensor radix width optimization achieved a within-scheme speedup of **N = 1.33x to 3.78x** across models (reducing PBS counts by 32.6% to 70.0%). On `phase2_logreg`, canonical Criterion latency improved by **1.46x** (0.4740 s down to 0.3258 s). However, on multi-layer CNNs, the cross-scheme gap remains **M = 31.7x to 94.8x**. This confirms the D17 thesis: while implementation engineering within TFHE yields significant constant-factor improvements (2x–4x), the fundamental structural gap between SIMD ciphertext batching (CKKS) and element-wise radix arithmetic (TFHE) on deep networks spans one to two orders of magnitude.
@@ -185,10 +185,10 @@ The study answers the motivating questions with concrete, reproducible data on c
    Decision tree ensembles (`phase8_trees`, `phase8_xgb`) evaluate natively and bit-for-bit exactly on TFHE via `scalar_ge_parallelized` comparison PBSs in 4.67 s and 4.85 s Criterion median (with 67 and 69 lookup PBS). Under leveled CKKS, `Compare` requires continuous smoothed step polynomial approximation over a linear map. For a 4-node tree graph with chained step functions (`split_cmp` and `leaf_sel`), the multiplicative level budget required (360 bits) exceeds the depth budget capacity (330 bits at $k=360, \log \Delta=30, \text{max\_poly\_degree}=15$). The models are rejected at load time as **unsupported on leveled CKKS at these parameters**. This highlights an asymmetric scheme capability: TFHE evaluates sharp discrete comparisons and branching logic natively without multiplicative level consumption, whereas leveled CKKS cannot evaluate chained tree branches without bootstrapping or parameter expansion.
 
 4. **D18: Raw 28×28 MNIST scale probe:**
-   The raw 28×28 MNIST scale probe (`phase16_mnist28_fixture.json`, 784 inputs) evaluates encrypted under TFHE in **119.99 s** for a server evaluation, easily meeting the ≤ 600 s feasibility gate. Decrypted logits match the integer reference bit-for-bit (10/10 exact). Under the approved D18 amendment, the probe is excluded from the controlled comparison suite because the raw 784-element input exceeds CKKS linear-transform SIMD slot capacity (`lt_slots = 256`), providing concrete evidence of input scale boundaries under single-ciphertext packing.
+   The raw 28×28 MNIST scale probe (`phase16_mnist28_fixture.json`, 784 inputs) evaluates encrypted under TFHE in **119.99 s** for a server evaluation, easily meeting the ≤ 600 s feasibility gate. Decrypted logits match the integer reference bit-for-bit (10/10 exact). Evaluation requires 49,215 total bootstraps, partitioned into 196 logical requantization lookups, 49,019 residual/carry bootstraps, and 588 comparison primitive invocations. Under the approved D18 amendment, the probe is excluded from the controlled comparison suite because the raw 784-element input exceeds CKKS linear-transform SIMD slot capacity (`lt_slots = 256`), providing concrete evidence of input scale boundaries under single-ciphertext packing.
 
 5. **D15: External Concrete-ML calibration:**
-   Native execution of Concrete-ML 1.9.0 on the identical M3 Pro host (`phase16-concrete-calibration.json`) on the `phase6_onnx` architecture under unrounded configuration ($p_{error}=2^{-40}$, 6-bit quantization) yields a median encrypted latency of **146.97 s** per sample, with 30/30 spot checks matching Concrete's reference. Penumbra's TFHE evaluates the same architecture in **75.68 s** Criterion median. This external calibration confirms that Penumbra's TFHE implementation operates within the same latency regime as industry-standard TFHE tooling on identical hardware, while reinforcing that Concrete-ML's separate quantizer and execution boundaries place it outside the controlled comparison.
+   Native execution of Concrete-ML 1.9.0 on the identical M3 Pro host (`phase16-concrete-calibration.json`) on the `phase6_onnx` architecture under unrounded configuration ($p_{\text{error}}=2^{-40}$, 6-bit quantization) with Python 3.11.13 yields a median encrypted latency of **146.97 s** per sample, with 30/30 spot checks matching Concrete's reference. Compiler statistics show circuit $p_{\text{error}} = 8.86 \times 10^{-13}$ and global $p = 9.57 \times 10^{-11}$. Penumbra's TFHE evaluates the same architecture in **75.68 s** Criterion median. This external calibration confirms that Penumbra's TFHE implementation operates within the same latency regime as industry-standard TFHE tooling on identical hardware, while reinforcing that Concrete-ML's separate quantizer and execution boundaries place it outside the controlled comparison.
 
 6. **Verdict on `PROJECT.md` §2:**
    `PROJECT.md` §2 originally asserted:
@@ -197,7 +197,7 @@ The study answers the motivating questions with concrete, reproducible data on c
    **Final Verdict:**
    - **For shallow, linear models (`phase2_logreg`):** The hypothesis is **supported**. TFHE achieves sub-second inference (**0.3258 s**, faster than CKKS's 0.3404 s) with bit-for-bit exactness, no rotation keys, and 18.6x lower server RAM.
    - **For discrete branching and tree ensembles (`phase8_trees`, `phase8_xgb`):** The hypothesis is **supported**. TFHE evaluates exact comparisons efficiently (~4.7 s), whereas leveled CKKS cannot evaluate the depth budget at these parameters.
-   - **For multi-layer networks (CNNs, MLPs with multiple activation stages):** The hypothesis is **refuted on latency**. CKKS SIMD diagonal transforms are **31x to 95x faster** than multi-block radix carry arithmetic. However, CKKS incurs bounded approximation error, requires declared error bounds, uses 15.5x larger server keys (1.74 GiB), and demands 10x–19x higher server RAM (4–5 GB).
+   - **For multi-layer networks (CNNs, MLPs with multiple activation stages):** The hypothesis is **refuted on latency**. CKKS SIMD diagonal transforms are **31x to 95x faster** than multi-block radix carry arithmetic. However, CKKS incurs bounded approximation error, requires declared error bounds, uses 15.5x larger server keys (1.74 GiB), and demands 8.3x–18.6x higher server RAM (3.85–5.13 GiB vs 274–498 MiB).
 
 ## Scope
 
